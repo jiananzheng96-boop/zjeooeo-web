@@ -1,0 +1,24 @@
+.site-header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #f0589f;
+    color: beige;
+}
+.site-header h1 {
+  margin: 0;
+}
+.site-header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+}
+.hero {
+  min-height: 500px;
+  background:
+    linear-gradient(
+      rgba(184, 65, 134, 0.4),
+      rgba(157, 76, 173, 0.4)
+    ), :local
+    
